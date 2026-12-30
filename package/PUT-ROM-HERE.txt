@@ -1,0 +1,2 @@
+把 braveff.zip 放這裡（split set 再加 hikaru.zip）。ROM 請自備，本包不含 ROM。
+Put braveff.zip here (plus hikaru.zip for split sets). ROM not included.

@@ -1,0 +1,17 @@
+# ROMs and ROM-derived data — never commit
+roms/
+*.zip
+bff_game.dll
+libbff_game.so
+builder/gen/
+builder/obj/
+builder/work/
+estados/
+*.sav
+braveff.ini
+# build artifacts
+*.o
+*.exe
+emu/win64/
+third_party/SDL2/
+third_party/Vulkan-Headers/
